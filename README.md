@@ -17,11 +17,28 @@ The site is data-driven: every page is built in the browser from the files in `d
 | Gallery | `gallery.html` | Seminar photos and crystals, with a lightbox |
 | Contact | `contact.html` | Phones, WhatsApp, email, map link, and a message form (WhatsApp or email) |
 
-## Editing content
+## Admin panel (easiest way to edit)
+
+Open **https://dibyajyotisatnami.github.io/reiki/admin.html**. From there you can edit courses (fees, next batch,
+syllabus, pictures), articles, student stories, gallery photos and contact details, without touching code.
+Each save is a commit to this repository; the live site updates about a minute later.
+
+To sign in you need a GitHub access token (one-time setup):
+
+1. On GitHub go to *Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token*.
+2. *Repository access*: **Only select repositories** → `reiki`.
+3. *Permissions → Repository permissions → Contents*: **Read and write**. Nothing else is needed.
+4. Generate, copy the token and paste it into the admin page.
+
+Treat the token like a password: anyone who has it can change the website. Tick "Remember me" only on your own
+device. If it is ever leaked, delete it on GitHub and make a new one.
+
+## Editing content by hand
 
 | To change… | Edit |
 |---|---|
-| Phone numbers, WhatsApp number, email, address, Facebook link, gallery photos | `data/site.js` |
+| Phone numbers, WhatsApp number, email, address, Facebook link | `data/site.js` |
+| Gallery photos | `data/gallery.js` |
 | Courses (add a course, fees, next batch date, syllabus) | `data/courses.js` |
 | Articles | `data/articles.js` |
 | Student stories | `data/testimonials.js` |

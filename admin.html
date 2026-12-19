@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin | Rupanjolis Reiki Clinic</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mulish:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+<header class="a-top">
+  <a class="brand" href="index.html" target="_blank" rel="noopener"><img src="images/brand/logo-mark.jpg" alt="" width="300" height="292"><span><b>Rupanjolis</b><small>Admin panel</small></span></a>
+  <div class="a-top-r" id="who" hidden><a class="a-link" href="index.html" target="_blank" rel="noopener">View website ↗</a><button class="a-btn ghost" id="logout">Log out</button></div>
+</header>
+
+<!-- login -->
+<section class="a-login" id="login">
+  <form class="a-card" id="login-form">
+    <h1>Admin login</h1>
+    <p>This panel saves your changes straight to the website's GitHub repository. The live site updates about a minute after you save.</p>
+    <label for="l-token">GitHub access token</label>
+    <input id="l-token" type="password" autocomplete="off" required placeholder="github_pat_…">
+    <label class="a-check"><input type="checkbox" id="l-remember" checked> Remember me on this device</label>
+    <details class="a-more"><summary>Repository settings</summary>
+      <label for="l-repo">Repository</label><input id="l-repo" value="DibyajyotiSatnami/reiki">
+      <label for="l-branch">Branch the website is published from</label><input id="l-branch" value="claude/adoring-newton-msedtz">
+    </details>
+    <button class="a-btn" type="submit">Log in</button>
+    <p class="a-err" id="login-err" role="alert"></p>
+    <details class="a-help"><summary>How do I get a token?</summary>
+      <ol>
+        <li>Sign in to GitHub as the owner of the <b>reiki</b> repository.</li>
+        <li>Open <b>Settings → Developer settings → Personal access tokens → Fine-grained tokens</b> and click <b>Generate new token</b>.</li>
+        <li>Name it "Reiki website admin". Under <b>Repository access</b> choose <b>Only select repositories</b> → <b>reiki</b>.</li>
+        <li>Under <b>Permissions → Repository permissions</b> set <b>Contents</b> to <b>Read and write</b>.</li>
+        <li>Click <b>Generate token</b>, copy it, and paste it above. Keep it secret: anyone with it can change the website.</li>
+      </ol>
+    </details>
+  </form>
+</section>
+
+<!-- panel -->
+<div class="a-wrap" id="panel" hidden>
+  <nav class="a-tabs" role="tablist">
+    <button role="tab" data-tab="courses" aria-selected="true">Courses</button>
+    <button role="tab" data-tab="articles">Articles</button>
+    <button role="tab" data-tab="testimonials">Student stories</button>
+    <button role="tab" data-tab="gallery">Gallery</button>
+    <button role="tab" data-tab="site">Contact &amp; site</button>
+  </nav>
+  <main class="a-main" id="main"></main>
+</div>
+
+<div class="a-toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/admin.js"></script>
+</body>
+</html>
