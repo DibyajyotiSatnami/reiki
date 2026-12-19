@@ -17,7 +17,7 @@ Sources checked on 2026-12-19:
 
 - The **database** (2026-04-15) was read in full. All the text, contacts and the image list below come from it.
 - **others.zip** has only fonts (Roboto, Roboto Slab) and security-plugin files. It has **no images**.
-- **The image files themselves are in `uploads.zip` (47 MB).** The Drive connector won't download files over 10 MB, so the image files are **not yet recovered**. Only their names and purposes are known.
+- **Update:** the uploads.zip was uploaded on 2026-12-19, and all 40 images were recovered and used in the new site (`images/`).
 
 ## Website status (from Gmail)
 
