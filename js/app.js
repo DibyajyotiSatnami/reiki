@@ -255,7 +255,7 @@
       <section class="band soft"><div class="wrap">
         <div class="grid g3 values">
           <div class="value"><h3>Attunement by the Grandmaster</h3><p>Every Reiki level includes an attunement given by the Grandmaster.</p></div>
-          <div class="value"><h3>Taught in Assamese &amp; English</h3><p>Seminars in Jorhat and online classes, with articles in both languages.</p></div>
+          <div class="value"><h3>Taught in Assamese &amp; English</h3><p>Seminars in Jorhat, with articles in both languages.</p></div>
           <div class="value"><h3>Support after the course</h3><p>Students stay connected through our Facebook and WhatsApp groups.</p></div>
         </div>
       </div></section>
@@ -329,8 +329,6 @@
               <h3>Enquire about this course</h3>
               <label for="e-name">Your name</label><input id="e-name" name="name" required autocomplete="name">
               <label for="e-phone">Phone / WhatsApp</label><input id="e-phone" name="phone" type="tel" required autocomplete="tel">
-              <label for="e-pref">I prefer</label>
-              <select id="e-pref" name="pref"><option>In person, Jorhat</option><option>Online</option><option>Either is fine</option></select>
               <label for="e-msg">Message (optional)</label><textarea id="e-msg" name="msg" rows="3"></textarea>
               <button class="btn btn-block" type="submit">${icon.wa} Send on WhatsApp</button>
               <p class="note">Opens WhatsApp with your enquiry filled in, ready to send to us.</p>
@@ -345,7 +343,7 @@
     app.querySelector("#enquiry").addEventListener("submit", (e) => {
       e.preventDefault();
       const f = e.target.elements;
-      const text = `Hello! I would like to enquire about the *${c.title}* course.\n\nName: ${f.name.value.trim()}\nPhone: ${f.phone.value.trim()}\nPreference: ${f.pref.value}` + (f.msg.value.trim() ? `\nMessage: ${f.msg.value.trim()}` : "");
+      const text = `Hello! I would like to enquire about the *${c.title}*${/course$/i.test(c.title) ? "" : " course"}.\n\nName: ${f.name.value.trim()}\nPhone: ${f.phone.value.trim()}` + (f.msg.value.trim() ? `\nMessage: ${f.msg.value.trim()}` : "");
       window.open(waLink(text), "_blank", "noopener");
     });
   };
