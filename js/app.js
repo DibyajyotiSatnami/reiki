@@ -189,7 +189,7 @@
     app.innerHTML = `
       <section class="hero">
         <div class="hero-bg" style="background-image:url('images/gallery/group-photo.jpg')"></div>
-        <div class="wrap hero-grid"><div class="hero-in">
+        <div class="wrap hero-in">
           <p class="kicker" lang="as">ৰেইকি : আত্ম-উপলদ্ধিৰ অন্য এক নাম</p>
           <h1>${esc(S.tagline)}</h1>
           <p class="lead">Reiki workshops, attunements and healing in Jorhat, Assam, with ${esc(S.teacher)}, independent Reiki trainer.</p>
@@ -203,7 +203,6 @@
             <li><b>Since 2019</b><span>seminars in Jorhat</span></li>
           </ul>
         </div>
-        <img class="hero-logo" src="images/brand/logo.jpg" alt="Rupanjolis Reiki Clinic logo" width="600" height="598"></div>
       </section>
 
       <section class="band"><div class="wrap split">
