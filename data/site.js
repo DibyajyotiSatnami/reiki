@@ -4,7 +4,7 @@
 */
 window.SITE = {
   name: "Reiki Technique",
-  clinic: "Rupanjali's Reiki Clinic",
+  clinic: "Rupanjolis Reiki Clinic",
   tagline: "Healing mind, body and spirit",
   teacher: "Rupanjali Satnami",
   address: "Bhakat Pamua Gaon, Jorhat, Assam",

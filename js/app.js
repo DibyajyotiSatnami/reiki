@@ -52,9 +52,9 @@
     h.className = "site-header";
     h.innerHTML = `
       <div class="wrap bar">
-        <a class="brand" href="index.html" aria-label="${esc(S.name)} home">
-          <img src="images/brand/logo-rupanjoli.jpg" alt="Rupanjoli Reiki Clinic logo" width="600" height="189">
-          <span><b>${esc(S.name)}</b><small>${esc(S.tagline)}</small></span>
+        <a class="brand" href="index.html" aria-label="Rupanjolis Reiki Clinic, home">
+          <img src="images/brand/logo-mark.jpg" alt="" width="300" height="292">
+          <span><b>Rupanjolis</b><small>Reiki Clinic</small></span>
         </a>
         <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
         <nav id="main-nav" class="nav" aria-label="Main">${links}
@@ -76,7 +76,7 @@
     f.innerHTML = `
       <div class="wrap cols">
         <div>
-          <img class="foot-logo" src="images/brand/logo-rupanjoli.jpg" alt="" width="600" height="189">
+          <img class="foot-logo" src="images/brand/logo.jpg" alt="Rupanjolis Reiki Clinic logo" width="600" height="598">
           <p>Reiki workshops, attunements and healing with ${esc(S.teacher)}, independent Reiki trainer in Jorhat, Assam.</p>
           ${S.facebookGroup ? `<a class="social" href="${esc(S.facebookGroup)}" target="_blank" rel="noopener">${icon.fb} Join our Facebook group</a>` : ""}
         </div>
@@ -189,7 +189,7 @@
     app.innerHTML = `
       <section class="hero">
         <div class="hero-bg" style="background-image:url('images/gallery/group-photo.jpg')"></div>
-        <div class="wrap hero-in">
+        <div class="wrap hero-grid"><div class="hero-in">
           <p class="kicker" lang="as">ৰেইকি : আত্ম-উপলদ্ধিৰ অন্য এক নাম</p>
           <h1>${esc(S.tagline)}</h1>
           <p class="lead">Reiki workshops, attunements and healing in Jorhat, Assam, with ${esc(S.teacher)}, independent Reiki trainer.</p>
@@ -203,6 +203,7 @@
             <li><b>Since 2019</b><span>seminars in Jorhat</span></li>
           </ul>
         </div>
+        <img class="hero-logo" src="images/brand/logo.jpg" alt="Rupanjolis Reiki Clinic logo" width="600" height="598"></div>
       </section>
 
       <section class="band"><div class="wrap split">
